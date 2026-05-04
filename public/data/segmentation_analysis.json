@@ -1,0 +1,55 @@
+{
+  "Global": {
+    "By Program Type": {
+      "Academic Support and Homework Help": {},
+      "STEM and Science Enrichment": {},
+      "Coding, Robotics and Computational Learning": {},
+      "Language Arts and Literacy Enrichment": {},
+      "Arts, Creativity and Performing Arts": {},
+      "Social and Emotional Learning (SEL) and Life Skills": {},
+      "Leadership and Character Development": {},
+      "Sports, Fitness and Recreation": {},
+      "Environmental and Outdoor Education": {}
+    },
+    "By Age Group": {
+      "Early Childhood (Ages 3 to 5)": {},
+      "Elementary School (Ages 6 to 10)": {},
+      "Middle School (Ages 11 to 13)": {},
+      "High School (Ages 14 to 18)": {}
+    },
+    "By Delivery Model": {
+      "School-Based Programs": {},
+      "Community-Based Programs": {},
+      "Private Center-Based Programs": {},
+      "Online Programs": {},
+      "Hybrid Programs": {}
+    },
+    "By Customer Type (Payer-Focused)": {
+      "Parents and Guardians": {},
+      "Educational Institutions": {},
+      "Non-Profit Organizations": {},
+      "Government and Public Agencies": {},
+      "Corporate and Employer Sponsors": {}
+    },
+    "By End-User (End Customer)": {
+      "Students (General Population)": {},
+      "Students with Special Educational Needs (SEN)": {},
+      "Gifted and Advanced Learners": {},
+      "English Language Learners (ELL)": {}
+    },
+    "By State": {
+      "California": {},
+      "Texas": {},
+      "Florida": {},
+      "New York": {},
+      "Chicago and Rest of Illinois": {},
+      "Georgia": {},
+      "Pennsylvania": {},
+      "Ohio": {},
+      "Rest of U.S. States": {}
+    },
+    "By Region": {
+      "U.S.": {}
+    }
+  }
+}
